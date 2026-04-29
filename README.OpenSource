@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "libwebm",
+        "License": "BSD-3-Clause",
+        "License File": "LICENSE.TXT",
+        "Version Number": "f2a982d748b80586ae53b89a2e6ebbc305848b8c",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/webm/libwebm.git@f2a982d748b80586ae53b89a2e6ebbc305848b8c",
+        "Description": "第三方软件libwebm，WebM容器格式解析和写入库"
+    }
+]
